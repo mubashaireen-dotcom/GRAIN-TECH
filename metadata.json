@@ -1,0 +1,6 @@
+{
+  "name": "GRAIN GUARD",
+  "description": "AI-powered early detection and prevention of grain spoilage in warehouses using simulated sensor telemetry and explainable risk analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
